@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — RCLONE MT5</title>
+<meta name="description" content="Informations sur l’usage personnel de RCLONE MT5 et l’autorisation Google Drive.">
+<style>
+:root{color-scheme:light;--ink:#172538;--muted:#52647a;--line:#dce5ef;--accent:#17694e;--bg:#f4f7fa;}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid #388069;outline-offset:3px}header{background:#fff;border-bottom:1px solid var(--line)}.bar{max-width:900px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.brand{font-weight:750;color:var(--ink);text-decoration:none}.nav{display:flex;gap:16px;flex-wrap:wrap}.nav a{text-decoration:none;color:var(--muted);font-size:.92rem}.nav a[aria-current=page]{color:var(--accent);font-weight:700}main{max-width:900px;margin:36px auto;padding:0 24px}.paper{padding:clamp(22px,5vw,42px);background:#fff;border:1px solid var(--line);border-radius:16px}h1{font-size:clamp(1.75rem,4vw,2.4rem);line-height:1.2;margin:0 0 16px;letter-spacing:-.03em}h2{font-size:1.2rem;margin:26px 0 8px;line-height:1.4}p{margin:0 0 14px}ul{padding-left:22px;margin-top:8px}li{margin:6px 0}.lead{font-size:1.05rem;color:var(--muted)}.scope{margin-top:24px;padding:15px 18px;border:1px solid #cfe2d7;background:#f0f8f3;border-radius:10px}code{overflow-wrap:anywhere;font-size:.91em}footer{max-width:900px;padding:0 24px 28px;margin:auto;color:var(--muted);font-size:.87rem}@media(max-width:480px){main{margin:20px auto;padding:0 12px}.bar{padding:14px 12px}.nav{gap:10px}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="index.html">RCLONE MT5</a><nav class="nav" aria-label="Navigation principale"><a href="index.html">Présentation</a> <a href="privacy.html" aria-current="page">Confidentialité</a> <a href="terms.html">Conditions d’utilisation</a></nav></div></header>
+<main><article class="paper"><h1>Politique de confidentialité — RCLONE MT5</h1>
+<p class="lead">Dernière mise à jour : 16 décembre 2026.</p>
+<h2>Responsable et finalité</h2>
+<p>RCLONE MT5 est un outil personnel exploité par le propriétaire du projet Google Cloud et du VPS associé. La seule finalité de l'intégration Google Drive est d'actualiser et de vérifier les copies des rapports techniques et statistiques du scanner.</p>
+<h2>Autorisation Google et données</h2>
+<p>L'intégration demande le niveau <code>https://www.googleapis.com/auth/drive.file</code>. Rclone utilise cette autorisation pour créer et mettre à jour les dossiers et fichiers qu'il gère, et lire les informations nécessaires aux contrôles de transfert (par exemple le nom, la taille et la somme de contrôle des fichiers). L'intégration ne demande pas un accès général à Google Drive, aux e-mails, aux contacts ou au calendrier.</p>
+<p>Les données copiées comprennent les rapports du scanner (symboles, horaires, scores, mesures directionnelles et analyses statistiques), des informations de surveillance technique du VPS (état des processus, mémoire et horodatages) et un manifeste de vérification. Les fichiers d'identifiants, les mots de passe et les codes sources ne sont pas inclus dans la sélection des fichiers exportés.</p>
+<h2>Utilisation, stockage et accès</h2>
+<p>Les fichiers originaux demeurent sur le VPS. Les copies sont mises à jour dans le dossier Google Drive du propriétaire, sans partage public configuré par l'intégration. Le programme conserve également un journal technique local. Les copies temporaires de travail sont normalement supprimées à la fin de chaque exécution ; les copies de Drive et leurs éventuelles anciennes versions sont conservées suivant les réglages et actions du propriétaire et les mécanismes de Google Drive.</p>
+<p>Les jetons OAuth de Rclone sont stockés sur le VPS dans sa configuration et ne sont pas publiés sur ce site. Les données obtenues au moyen de l'API Google sont utilisées par RCLONE MT5 uniquement pour fournir et contrôler ses fonctions de copie de fichiers. L'intégration ne vend pas ces données et ne les utilise pas pour la publicité ou l'entraînement de modèles d'IA.</p>
+<h2>Services distincts</h2>
+<p>Google Drive héberge les copies. Le propriétaire peut, à sa demande et au moyen d'une connexion distincte à son compte Google, consulter ses rapports dans ChatGPT. Cette consultation est extérieure au programme d'export RCLONE MT5 et relève des conditions et paramètres de confidentialité du service concerné. Le site d'information est hébergé par GitHub Pages et ne contient pas les rapports privés.</p>
+<h2>Contrôle, révocation et suppression</h2>
+<p>Le propriétaire peut arrêter la tâche de transfert sur son VPS, <a href="https://myaccount.google.com/connections">révoquer l'accès OAuth depuis son compte Google</a>, puis supprimer les copies et leurs versions disponibles dans Google Drive et les fichiers locaux qu'il ne souhaite plus conserver. Le programme ne supprime pas automatiquement les données originales. Pour toute question ou demande concernant cette intégration, utiliser l'adresse d'assistance du responsable affichée sur l'écran de consentement Google de RCLONE MT5.</p>
+<h2>Site d'information</h2>
+<p>Ce site statique ne contient ni formulaire, ni script d'analyse d'audience, ni cookie ajouté par le site. L'hébergeur peut traiter les informations techniques nécessaires à la mise à disposition du site selon sa propre politique de confidentialité.</p>
+</article></main>
+<footer>RCLONE MT5 — outil privé de transfert des rapports.</footer>
+</body>
+</html>
